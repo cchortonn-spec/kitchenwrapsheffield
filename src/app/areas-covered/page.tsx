@@ -33,6 +33,7 @@ const areaLinks: Partial<Record<string, string>> = {
   Totley: "/areas-covered/totley",
   Bradway: "/areas-covered/bradway",
   Greenhill: "/areas-covered/greenhill",
+  Greystones: "/areas-covered/greystones",
   Beauchief: "/areas-covered/beauchief",
 };
 

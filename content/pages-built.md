@@ -34,6 +34,7 @@ This file tracks pages present in the current app routes.
 - `/areas-covered/sheffield-city-centre` — Kitchen Wrapping in Sheffield City Centre — built 2026-11-13 — self-score 94/100
 - `/areas-covered/bradway` — Kitchen Wrapping in Bradway — built 2026-11-20 — self-score 94/100
 - `/areas-covered/greenhill` — Kitchen Wrapping in Greenhill — built 2026-11-27 — self-score 94/100
+- `/areas-covered/greystones` — Kitchen Wrapping in Greystones — built 2026-12-04 — self-score 94/100
 
 ## Cost/pricing SEO pages
 

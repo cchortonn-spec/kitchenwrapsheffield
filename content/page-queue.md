@@ -25,6 +25,7 @@ Ranked SEO expansion targets. Take the highest-priority item that is not already
 - [x] Sheffield City Centre — built 2026-11-13 at `/areas-covered/sheffield-city-centre`
 - [x] Bradway — built 2026-11-20 at `/areas-covered/bradway`
 - [x] Greenhill — built 2026-11-27 at `/areas-covered/greenhill`
+- [x] Greystones — built 2026-12-04 at `/areas-covered/greystones`
 
 ## Cost/pricing pages
 

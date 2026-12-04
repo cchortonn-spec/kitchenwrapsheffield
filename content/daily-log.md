@@ -143,3 +143,9 @@ Self-score: 94/100.
 Built `/areas-covered/greenhill` because the named problem and comparison targets remain covered by active PRs (#18-#21), the original listed suburb pages are already live, and Greenhill is a genuine unbuilt S8 service-area suburb with enough local specificity to avoid duplicating Beauchief or Woodseats.
 The page focuses on Greenhill homes around Greenhill Main Road, School Lane, Bocking Lane, the historic village green and pond area, Meadowhead, Lowedges, Beauchief and Woodseats, with survey-first guidance on older doors, worktop suitability, access and finish choices that suit the conservation-area village spine and practical family homes.
 Self-score: 94/100.
+
+## 2026-12-04
+
+Built `/areas-covered/greystones` because the named problem and comparison targets remain covered by active PRs (#18-#21), the original listed suburb pages are already live, and Greystones is a genuine S11 service-area suburb with enough local detail to avoid duplicating Ecclesall.
+The page focuses on Greystones homes around Greystones Road, Dobbin Hill, Bingham Park Road, High Storrs Road, Bingham Park, Shepherd Wheel, Whiteley Woods, Hunter's Bar, Banner Cross and Ecclesall edges, with survey-first guidance on family kitchens, access, worktop suitability and finishes that suit the Porter Valley edge.
+Self-score: 94/100.

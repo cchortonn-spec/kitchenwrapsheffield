@@ -124,6 +124,11 @@ export const AREAS = [
       "S8 homes around Greenhill Main Road, School Lane, Bocking Lane and Meadowhead — careful surface checks before any wrap is recommended.",
   },
   {
+    name: "Greystones",
+    blurb:
+      "S11 homes around Greystones Road, Bingham Park and High Storrs Road — calm kitchen updates planned around the room, access and finish.",
+  },
+  {
     name: "Beauchief",
     blurb:
       "Beauchief and Abbeydale Road corridor — convenient for us and for homeowners who want a quick transformation.",

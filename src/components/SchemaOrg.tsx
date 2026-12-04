@@ -57,6 +57,7 @@ export function localBusinessSchema(): JsonLd {
       "Totley",
       "Bradway",
       "Greenhill",
+      "Greystones",
       "Beauchief",
       "Millhouses",
     ],
